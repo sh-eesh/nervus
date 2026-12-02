@@ -25,22 +25,22 @@ impl Tensor {
         Ok(Self { data, shape })
     }
 
-    // Returns a read-only view of tensor's value
+    /// Returns a read-only view of tensor's value
     pub fn data(&self) -> &[f32] {
         &self.data
     }
 
-    // Returns a read-only view of tensor's dimension
+    /// Returns a read-only view of tensor's dimension
     pub fn shape(&self) -> &[usize] {
         &self.shape
     }
 
-    // Returns the number of dimensions in the tensor
+    /// Returns the number of dimensions in the tensor
     pub fn ndim(&self) -> usize {
         self.shape.len()
     }
 
-    // Retusn the number of elements in the tensor
+    /// Retusn the number of elements in the tensor
     pub fn numel(&self) -> usize {
         self.data.len()
     }
