@@ -7,6 +7,7 @@ pub enum TensorError {
     ShapeOverflow,
 }
 
+// Show the user what error did they encounter
 impl fmt::Display for TensorError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
@@ -24,4 +25,5 @@ impl fmt::Display for TensorError {
     }
 }
 
+// Allows TensorError to work with Rust's standard error handling
 impl std::error::Error for TensorError {}
